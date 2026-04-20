@@ -1,0 +1,319 @@
+* {
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+   font-family:"instrument",serif;
+}
+
+body {
+    background:linear-gradient(rgb(9, 0, 0), #050000); 
+    color: #faecec;
+    line-height: 1.6;
+    font-family: "instrument",serif;
+}
+header {
+    text-align: center;
+    padding: 20px;
+    border-bottom: 1px solid raba(255, 0, 0);
+}
+header h1 {
+    font-size: 5em;
+    font-family: "instrument",serif;
+    color: #faecec;
+    text-shadow: 0 0 30px #970909, 0 0 60px #970909, 0 0 50px #970909;
+}
+header h2 {
+     font-size: 2em;
+     font-family: "instrument",serif;
+     color:#faecec;
+     text-shadow: 0 0 30px #970909, 0 0 60px #970909, 0 0 70px #970909;
+}
+.hero {
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+}
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.326);
+}
+.hero h2,
+.hero p,
+.hero button {
+  position: relative;
+  z-index: 1;
+}
+.hero h2 {
+    font-size: 2em;
+    color: #970909;
+    font-family:"instrument",serif;
+}
+.hero p {
+    height: 10vh;
+    font-size: 1.2em;
+    font-family:"instrument",serif;
+    color: #970909;
+    margin-top: 10px;
+}
+.hero button {
+    margin-top: 20px;
+    padding: 12px 60px;
+    background: #970909;
+    border: none;
+    color: #fff;
+    cursor: pointer;
+    font-size: 1.5em;
+    font-family:"instrument",serif;
+    transition: 0.3s;  
+}
+.hero button:hover {
+  background: #970909;
+  transform: scale(1.05);
+}
+
+.festival-info  {
+    gap: 20px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    padding: 60px 20px;
+    flex-direction: column;
+    margin: auto;
+    max-width: 900px;
+    color: #ccc;
+}
+.festival-info h3 {
+    font-size: 2em;
+    color: #970909;
+    height: 10vh;
+}
+.title-line {
+  position: relative;
+  display: inline-block;
+  text-align: center;
+  margin: 40px 0;
+  letter-spacing: 3px;
+}
+.title-line::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -10px;
+  width: 200px;
+  height: 2px;
+  background: #970909;
+  transition: 0.4s ease;
+  transform: translate(-50%);
+}
+.title-line:hover::after {
+  width: 100%;
+}
+.festival-info p {
+    font-size: 1em;
+    color: #fff;
+    max-width: 800px;
+    margin: 0 auto;
+    line-height: 1.5;
+}
+
+.movies {
+    gap: 20px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+    flex-direction: column;
+}
+.movies h2{
+    font-size: 2em;
+    color: #970909;
+    height: 10vh;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+.card {
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 20px;
+  padding: 15px;
+  width: 250px;
+  transition: 0.3s;
+}
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 10px #970909;
+}
+
+.card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+.card img {
+  transition: 0.4s;
+  object-position: center;
+}
+
+.card:hover img {
+  transform: scale(1.1);
+}
+.card h3 {
+  padding: 10px;
+  color: #fff;
+}
+.director {
+  color: #970909;
+  font-size: 1rem;
+  text-shadow: 0 0 5px #300202;
+}
+.card p:nth-child(3) {
+  color: #970909;
+}
+.card p {
+  padding: 0 10px 10px;
+  color: #aaa;
+  font-size: 0.9rem;
+}
+.card:hover {
+  transform: translateY(-10px);
+  border-color: #970909;
+}
+.program {
+  padding: 60px 20px;
+  gap: 20px;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+  flex-direction: column;
+}
+.day {
+  margin: 50px;
+}
+
+.program h2 {
+  font-size: 2em;
+  color: #970909;
+  height: 30vh;
+  font-family: "instrument",serif;
+}
+.day {
+  margin: 50px;
+}
+
+.timeline {
+  position: relative;
+  display: inline-block;
+  text-align: center;
+  margin: 40px 0;
+  letter-spacing: 3px;
+}
+.timeline {
+  max-width: 900px;
+  margin: auto;
+}
+.program h3 {
+  font-size: 2em;
+  color: #ffffff;
+  height: 20vh;
+  margin: 10px;
+  font-family: "instrument",serif;
+}
+.event {
+  display: flex;
+  font-size: 2rem;
+  align-items: center;
+  margin: 20px 0;
+}
+.dot {
+  width: 12px;
+  height: 12px;
+  background: #b30000;
+  border-radius: 50%;
+  margin-right: 15px;
+}
+
+.event .card {
+  display: flex;
+  justify-content:left;
+  align-items:first baseline ;
+  width: 600px;
+  padding: 60px;
+}
+.btn-fill {
+  background: #970909;
+  border: none;
+  padding: 8px 15px;
+  color: white;
+  cursor: pointer;
+  justify-content: space-between;
+  position: sticky;
+}
+.btn-outline {
+  background: transparent;
+  border: 1px solid #970909;
+  padding: 8px 15px;
+  color: #fff;
+  cursor: pointer;
+}
+
+.location {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.location img {
+  width: 200px;
+  margin: 20px 0;
+}
+.contact {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.contact form {
+  display: flex;
+  flex-direction: column;
+  max-width: 500px;
+  margin: auto;
+  gap: 10px;
+}
+.contact input,
+.contact textarea {
+  padding: 12px;
+  background: #111;
+  border: 1px solid #333;
+  color: #fff;
+}
+.contact button {
+  background: #b30000;
+  border: none;
+  padding: 12px;
+  color: white;
+  cursor: pointer;
+}
+@media (max-width: 768px) {
+  .hero h2 {
+    font-size: 2rem;
+  }
+
+  .event {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .event .card {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
